@@ -1000,7 +1000,7 @@
       .hero-constellation { display: none; }
     }
 
-    /* ── SHORT WINDOWS (wide but short — laptops at low height) ── */
+    /* ── SHORT WINDOWS (wide but short, laptops at low height) ── */
     @media (max-height: 700px) and (min-width: 1025px) {
       #hero { padding-top: 6rem; padding-bottom: 4rem; }
       .hero-h1 { font-size: clamp(2.4rem, 4vw, 4rem); }
@@ -1059,7 +1059,7 @@
   <div class="intro-label">What I do</div>
   <p class="intro-text">
     I work with stakeholders to figure out what they actually need, then build the spatial tools, pipelines, and visualizations to get them there.
-    <span>That's meant GIS automation for state environmental agencies, compliance dashboards for federal building scientists, and fire and aerosol analysis for an environmental health organization. The work lives at the intersection of translating stakeholder requirements into precise technical specifications and executing on them end to end.</span>
+    <span>That's meant GIS automation for state environmental agencies, compliance dashboards for federal building scientists, fire and aerosol analysis for an environmental health organization, and indoor mapping models for a VA hospital. The work lives at the intersection of translating stakeholder requirements into precise technical specifications and executing on them end to end.</span>
   </p>
 </section>
 
@@ -1075,7 +1075,7 @@
   </div>
 
   <div class="about-bio">
-    <p>GIS and data analytics specialist based in Hyattsville, MD, with about nine years of work across environmental consulting, public health, federal building sciences, and satellite imagery. M.S. from Clark University, B.S. from UMBC. Across all of it, the consistent focus has been spatial data that requires significant cleaning and structuring before it can be used.</p>
+    <p>GIS and data analytics specialist based in Hyattsville, MD, with about ten years of work across environmental consulting, public health, federal building sciences, satellite imagery, and BIM. M.S. from Clark University, B.S. from UMBC. Across all of it, the consistent focus has been spatial data that requires significant cleaning and structuring before it can be used.</p>
     <p>Most of my projects start with understanding what a stakeholder actually needs and mapping that to a clear set of technical requirements. From there, the work is translating those requirements into a technical workflow and executing on it cleanly. Getting that translation right is where most projects succeed or fall apart.</p>
     <p>Active Secret clearance. Experienced with AWS, enterprise GIS stacks, and Linux. Python is my primary scripting language, used extensively for automation, data processing, and eliminating repetitive manual workflows.</p>
   </div>
@@ -1142,8 +1142,10 @@
         <span class="skill-chip">ArcGIS Pro</span>
         <span class="skill-chip">ArcGIS Online</span>
         <span class="skill-chip">ArcGIS Enterprise</span>
+        <span class="skill-chip">ArcGIS Indoors</span>
         <span class="skill-chip">QGIS</span>
         <span class="skill-chip">Google Earth Engine</span>
+        <span class="skill-chip">Revit</span>
         <span class="skill-chip">ENVI</span>
         <span class="skill-chip">TerrSet</span>
       </div>
@@ -1194,6 +1196,26 @@
   </div>
 
   <div class="exp-timeline">
+
+    <div class="exp-item">
+      <div class="exp-left">
+        <span class="exp-dates">Apr 2026 – Nov 2026</span>
+      </div>
+      <div class="exp-dot"></div>
+      <div class="exp-right">
+        <p class="exp-role">CAD/BIM Technician &amp; Analyst</p>
+        <p class="exp-org">geoConvergence</p>
+        <ul class="exp-bullets">
+          <li>Started as a contractor and was brought on full-time after a month, working on Revit modeling and ArcGIS Indoors pipelines that were new to me when I started</li>
+          <li>Helped finish the Revit model and ArcGIS Indoors compatibility for a large hospital on the West LA VA campus, roughly 900,000 sq ft</li>
+          <li>Helped automate wall and door placement from point clouds, and aligned survey point and project north so models lined up with GIS data</li>
+          <li>Worked between the BIM and GIS teams so each side could use the other's data without rework</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="etag">Revit</span><span class="etag">ArcGIS Indoors</span><span class="etag">Scan-to-BIM</span><span class="etag">Point Clouds</span>
+        </div>
+      </div>
+    </div>
 
     <div class="exp-item">
       <div class="exp-left">
@@ -1385,11 +1407,36 @@
   <div class="portfolio-block">
     <div class="work-header">
       <h2 class="work-title">Work projects</h2>
-      <span class="work-count">6 projects</span>
+      <span class="work-count">7 projects</span>
     </div>
-    <p class="portfolio-block-desc">Projects built on the job, for employers and clients. No live links — most live behind internal systems or client accounts.</p>
+    <p class="portfolio-block-desc">Projects built on the job, for employers and clients. No live links, since most live behind internal systems or client accounts.</p>
 
     <div class="project-list">
+
+      <div class="project-row" data-type="static">
+        <div class="proj-thumb">
+          <div class="proj-thumb-inner">
+            <img src="images/west-la-va-model.jpg"
+                 alt="Layered scale model of a large hospital building shown from two angles"
+                 style="object-position: center 45%;"
+                 onerror="this.style.display='none'">
+          </div>
+        </div>
+        <div class="proj-body">
+          <div>
+            <p class="proj-type">BIM · Indoor GIS</p>
+            <h3 class="proj-title">West LA VA Hospital:<br>Revit to ArcGIS Indoors</h3>
+            <p class="proj-desc">The goal was to get a very large hospital building ready for indoor mapping. I helped complete the Revit model, automated parts of the point cloud workflow, and made sure the model worked inside ArcGIS Indoors. Built at geoConvergence.</p>
+          </div>
+          <div class="proj-footer">
+            <div class="proj-tags">
+              <span class="ptag">Revit</span>
+              <span class="ptag">ArcGIS Indoors</span>
+              <span class="ptag">Point clouds</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <div class="project-row" data-type="dataviz">
         <div class="proj-thumb">
@@ -1557,7 +1604,7 @@
 </section>
 
 <footer>
-  <p>© 2025 Zoë Maymon</p>
+  <p>© 2026 Zoë Maymon</p>
   <p>Built for GitHub Pages</p>
 </footer>
 
